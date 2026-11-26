@@ -1,0 +1,27 @@
+.ribbon {
+  overflow: hidden;
+  mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+}
+
+.track {
+  display: flex;
+  gap: 14px;
+  width: max-content;
+  padding: 10px 0;
+  animation: drift 60s linear infinite;
+}
+
+.item {
+  display: block;
+  transform: rotate(var(--r));
+}
+
+.item img {
+  box-shadow: var(--shadow-sm);
+}
+
+@keyframes drift {
+  to {
+    transform: translateX(-50%);
+  }
+}

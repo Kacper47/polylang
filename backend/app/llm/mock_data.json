@@ -1,0 +1,585 @@
+{
+ "theme": "restaurant",
+ "concepts": [
+  {
+   "terms": {
+    "pl": "karta dań",
+    "en-GB": "menu",
+    "en-US": "menu",
+    "de": "die Speisekarte",
+    "fr": "la carte",
+    "it": "il menù",
+    "es": "la carta",
+    "pt": "a ementa",
+    "nl": "de menukaart",
+    "sv": "meny",
+    "no": "meny",
+    "da": "menukort",
+    "fi": "ruokalista",
+    "hu": "étlap",
+    "ro": "meniu",
+    "bg": "меню",
+    "el": "ο κατάλογος",
+    "uk": "меню",
+    "ru": "меню"
+   },
+   "transliterations": {
+    "bg": "menyu",
+    "el": "o katálogos",
+    "uk": "meniu",
+    "ru": "menyu"
+   }
+  },
+  {
+   "terms": {
+    "pl": "kelner",
+    "en-GB": "waiter",
+    "en-US": "waiter",
+    "de": "der Kellner",
+    "fr": "le serveur",
+    "it": "il cameriere",
+    "es": "el camarero",
+    "pt": "o empregado de mesa",
+    "nl": "de ober",
+    "sv": "servitör",
+    "no": "servitør",
+    "da": "tjener",
+    "fi": "tarjoilija",
+    "hu": "pincér",
+    "ro": "chelner",
+    "bg": "сервитьор",
+    "el": "ο σερβιτόρος",
+    "uk": "офіціант",
+    "ru": "официант"
+   },
+   "transliterations": {
+    "bg": "servityor",
+    "el": "o servitóros",
+    "uk": "ofitsiant",
+    "ru": "ofitsiant"
+   }
+  },
+  {
+   "terms": {
+    "pl": "rachunek",
+    "en-GB": "bill",
+    "en-US": "check",
+    "de": "die Rechnung",
+    "fr": "l'addition",
+    "it": "il conto",
+    "es": "la cuenta",
+    "pt": "a conta",
+    "nl": "de rekening",
+    "sv": "nota",
+    "no": "regning",
+    "da": "regning",
+    "fi": "lasku",
+    "hu": "számla",
+    "ro": "notă de plată",
+    "bg": "сметка",
+    "el": "ο λογαριασμός",
+    "uk": "рахунок",
+    "ru": "счёт"
+   },
+   "transliterations": {
+    "bg": "smetka",
+    "el": "o logariasmós",
+    "uk": "rakhunok",
+    "ru": "schyot"
+   }
+  },
+  {
+   "terms": {
+    "pl": "stolik",
+    "en-GB": "table",
+    "en-US": "table",
+    "de": "der Tisch",
+    "fr": "la table",
+    "it": "il tavolo",
+    "es": "la mesa",
+    "pt": "a mesa",
+    "nl": "de tafel",
+    "sv": "bord",
+    "no": "bord",
+    "da": "bord",
+    "fi": "pöytä",
+    "hu": "asztal",
+    "ro": "masă",
+    "bg": "маса",
+    "el": "το τραπέζι",
+    "uk": "столик",
+    "ru": "столик"
+   },
+   "transliterations": {
+    "bg": "masa",
+    "el": "to trapézi",
+    "uk": "stolyk",
+    "ru": "stolik"
+   }
+  },
+  {
+   "terms": {
+    "pl": "woda",
+    "en-GB": "water",
+    "en-US": "water",
+    "de": "das Wasser",
+    "fr": "l'eau",
+    "it": "l'acqua",
+    "es": "el agua",
+    "pt": "a água",
+    "nl": "het water",
+    "sv": "vatten",
+    "no": "vann",
+    "da": "vand",
+    "fi": "vesi",
+    "hu": "víz",
+    "ro": "apă",
+    "bg": "вода",
+    "el": "το νερό",
+    "uk": "вода",
+    "ru": "вода"
+   },
+   "transliterations": {
+    "bg": "voda",
+    "el": "to neró",
+    "uk": "voda",
+    "ru": "voda"
+   }
+  },
+  {
+   "terms": {
+    "pl": "chleb",
+    "en-GB": "bread",
+    "en-US": "bread",
+    "de": "das Brot",
+    "fr": "le pain",
+    "it": "il pane",
+    "es": "el pan",
+    "pt": "o pão",
+    "nl": "het brood",
+    "sv": "bröd",
+    "no": "brød",
+    "da": "brød",
+    "fi": "leipä",
+    "hu": "kenyér",
+    "ro": "pâine",
+    "bg": "хляб",
+    "el": "το ψωμί",
+    "uk": "хліб",
+    "ru": "хлеб"
+   },
+   "transliterations": {
+    "bg": "hlyab",
+    "el": "to psomí",
+    "uk": "khlib",
+    "ru": "khleb"
+   }
+  },
+  {
+   "terms": {
+    "pl": "zupa",
+    "en-GB": "soup",
+    "en-US": "soup",
+    "de": "die Suppe",
+    "fr": "la soupe",
+    "it": "la zuppa",
+    "es": "la sopa",
+    "pt": "a sopa",
+    "nl": "de soep",
+    "sv": "soppa",
+    "no": "suppe",
+    "da": "suppe",
+    "fi": "keitto",
+    "hu": "leves",
+    "ro": "supă",
+    "bg": "супа",
+    "el": "η σούπα",
+    "uk": "суп",
+    "ru": "суп"
+   },
+   "transliterations": {
+    "bg": "supa",
+    "el": "i soúpa",
+    "uk": "sup",
+    "ru": "sup"
+   }
+  },
+  {
+   "terms": {
+    "pl": "deser",
+    "en-GB": "dessert",
+    "en-US": "dessert",
+    "de": "der Nachtisch",
+    "fr": "le dessert",
+    "it": "il dolce",
+    "es": "el postre",
+    "pt": "a sobremesa",
+    "nl": "het nagerecht",
+    "sv": "efterrätt",
+    "no": "dessert",
+    "da": "dessert",
+    "fi": "jälkiruoka",
+    "hu": "desszert",
+    "ro": "desert",
+    "bg": "десерт",
+    "el": "το επιδόρπιο",
+    "uk": "десерт",
+    "ru": "десерт"
+   },
+   "transliterations": {
+    "bg": "desert",
+    "el": "to epidórpio",
+    "uk": "desert",
+    "ru": "desert"
+   }
+  },
+  {
+   "terms": {
+    "pl": "kawa",
+    "en-GB": "coffee",
+    "en-US": "coffee",
+    "de": "der Kaffee",
+    "fr": "le café",
+    "it": "il caffè",
+    "es": "el café",
+    "pt": "o café",
+    "nl": "de koffie",
+    "sv": "kaffe",
+    "no": "kaffe",
+    "da": "kaffe",
+    "fi": "kahvi",
+    "hu": "kávé",
+    "ro": "cafea",
+    "bg": "кафе",
+    "el": "ο καφές",
+    "uk": "кава",
+    "ru": "кофе"
+   },
+   "transliterations": {
+    "bg": "kafe",
+    "el": "o kafés",
+    "uk": "kava",
+    "ru": "kofe"
+   }
+  },
+  {
+   "terms": {
+    "pl": "herbata",
+    "en-GB": "tea",
+    "en-US": "tea",
+    "de": "der Tee",
+    "fr": "le thé",
+    "it": "il tè",
+    "es": "el té",
+    "pt": "o chá",
+    "nl": "de thee",
+    "sv": "te",
+    "no": "te",
+    "da": "te",
+    "fi": "tee",
+    "hu": "tea",
+    "ro": "ceai",
+    "bg": "чай",
+    "el": "το τσάι",
+    "uk": "чай",
+    "ru": "чай"
+   },
+   "transliterations": {
+    "bg": "chay",
+    "el": "to tsái",
+    "uk": "chai",
+    "ru": "chay"
+   }
+  },
+  {
+   "terms": {
+    "pl": "wino",
+    "en-GB": "wine",
+    "en-US": "wine",
+    "de": "der Wein",
+    "fr": "le vin",
+    "it": "il vino",
+    "es": "el vino",
+    "pt": "o vinho",
+    "nl": "de wijn",
+    "sv": "vin",
+    "no": "vin",
+    "da": "vin",
+    "fi": "viini",
+    "hu": "bor",
+    "ro": "vin",
+    "bg": "вино",
+    "el": "το κρασί",
+    "uk": "вино",
+    "ru": "вино"
+   },
+   "transliterations": {
+    "bg": "vino",
+    "el": "to krasí",
+    "uk": "vyno",
+    "ru": "vino"
+   }
+  },
+  {
+   "terms": {
+    "pl": "piwo",
+    "en-GB": "beer",
+    "en-US": "beer",
+    "de": "das Bier",
+    "fr": "la bière",
+    "it": "la birra",
+    "es": "la cerveza",
+    "pt": "a cerveja",
+    "nl": "het bier",
+    "sv": "öl",
+    "no": "øl",
+    "da": "øl",
+    "fi": "olut",
+    "hu": "sör",
+    "ro": "bere",
+    "bg": "бира",
+    "el": "η μπίρα",
+    "uk": "пиво",
+    "ru": "пиво"
+   },
+   "transliterations": {
+    "bg": "bira",
+    "el": "i bíra",
+    "uk": "pyvo",
+    "ru": "pivo"
+   }
+  },
+  {
+   "terms": {
+    "pl": "widelec",
+    "en-GB": "fork",
+    "en-US": "fork",
+    "de": "die Gabel",
+    "fr": "la fourchette",
+    "it": "la forchetta",
+    "es": "el tenedor",
+    "pt": "o garfo",
+    "nl": "de vork",
+    "sv": "gaffel",
+    "no": "gaffel",
+    "da": "gaffel",
+    "fi": "haarukka",
+    "hu": "villa",
+    "ro": "furculiță",
+    "bg": "вилица",
+    "el": "το πιρούνι",
+    "uk": "виделка",
+    "ru": "вилка"
+   },
+   "transliterations": {
+    "bg": "vilitsa",
+    "el": "to piroúni",
+    "uk": "vydelka",
+    "ru": "vilka"
+   }
+  },
+  {
+   "terms": {
+    "pl": "nóż",
+    "en-GB": "knife",
+    "en-US": "knife",
+    "de": "das Messer",
+    "fr": "le couteau",
+    "it": "il coltello",
+    "es": "el cuchillo",
+    "pt": "a faca",
+    "nl": "het mes",
+    "sv": "kniv",
+    "no": "kniv",
+    "da": "kniv",
+    "fi": "veitsi",
+    "hu": "kés",
+    "ro": "cuțit",
+    "bg": "нож",
+    "el": "το μαχαίρι",
+    "uk": "ніж",
+    "ru": "нож"
+   },
+   "transliterations": {
+    "bg": "nozh",
+    "el": "to machaíri",
+    "uk": "nizh",
+    "ru": "nozh"
+   }
+  },
+  {
+   "terms": {
+    "pl": "łyżka",
+    "en-GB": "spoon",
+    "en-US": "spoon",
+    "de": "der Löffel",
+    "fr": "la cuillère",
+    "it": "il cucchiaio",
+    "es": "la cuchara",
+    "pt": "a colher",
+    "nl": "de lepel",
+    "sv": "sked",
+    "no": "skje",
+    "da": "ske",
+    "fi": "lusikka",
+    "hu": "kanál",
+    "ro": "lingură",
+    "bg": "лъжица",
+    "el": "το κουτάλι",
+    "uk": "ложка",
+    "ru": "ложка"
+   },
+   "transliterations": {
+    "bg": "lazhitsa",
+    "el": "to koutáli",
+    "uk": "lozhka",
+    "ru": "lozhka"
+   }
+  },
+  {
+   "terms": {
+    "pl": "talerz",
+    "en-GB": "plate",
+    "en-US": "plate",
+    "de": "der Teller",
+    "fr": "l'assiette",
+    "it": "il piatto",
+    "es": "el plato",
+    "pt": "o prato",
+    "nl": "het bord",
+    "sv": "tallrik",
+    "no": "tallerken",
+    "da": "tallerken",
+    "fi": "lautanen",
+    "hu": "tányér",
+    "ro": "farfurie",
+    "bg": "чиния",
+    "el": "το πιάτο",
+    "uk": "тарілка",
+    "ru": "тарелка"
+   },
+   "transliterations": {
+    "bg": "chiniya",
+    "el": "to piáto",
+    "uk": "tarilka",
+    "ru": "tarelka"
+   }
+  },
+  {
+   "terms": {
+    "pl": "szklanka",
+    "en-GB": "glass",
+    "en-US": "glass",
+    "de": "das Glas",
+    "fr": "le verre",
+    "it": "il bicchiere",
+    "es": "el vaso",
+    "pt": "o copo",
+    "nl": "het glas",
+    "sv": "glas",
+    "no": "glass",
+    "da": "glas",
+    "fi": "lasi",
+    "hu": "pohár",
+    "ro": "pahar",
+    "bg": "чаша",
+    "el": "το ποτήρι",
+    "uk": "склянка",
+    "ru": "стакан"
+   },
+   "transliterations": {
+    "bg": "chasha",
+    "el": "to potíri",
+    "uk": "sklianka",
+    "ru": "stakan"
+   }
+  },
+  {
+   "terms": {
+    "pl": "sól",
+    "en-GB": "salt",
+    "en-US": "salt",
+    "de": "das Salz",
+    "fr": "le sel",
+    "it": "il sale",
+    "es": "la sal",
+    "pt": "o sal",
+    "nl": "het zout",
+    "sv": "salt",
+    "no": "salt",
+    "da": "salt",
+    "fi": "suola",
+    "hu": "só",
+    "ro": "sare",
+    "bg": "сол",
+    "el": "το αλάτι",
+    "uk": "сіль",
+    "ru": "соль"
+   },
+   "transliterations": {
+    "bg": "sol",
+    "el": "to aláti",
+    "uk": "sil",
+    "ru": "sol"
+   }
+  },
+  {
+   "terms": {
+    "pl": "śniadanie",
+    "en-GB": "breakfast",
+    "en-US": "breakfast",
+    "de": "das Frühstück",
+    "fr": "le petit-déjeuner",
+    "it": "la colazione",
+    "es": "el desayuno",
+    "pt": "o pequeno-almoço",
+    "nl": "het ontbijt",
+    "sv": "frukost",
+    "no": "frokost",
+    "da": "morgenmad",
+    "fi": "aamiainen",
+    "hu": "reggeli",
+    "ro": "micul dejun",
+    "bg": "закуска",
+    "el": "το πρωινό",
+    "uk": "сніданок",
+    "ru": "завтрак"
+   },
+   "transliterations": {
+    "bg": "zakuska",
+    "el": "to proinó",
+    "uk": "snidanok",
+    "ru": "zavtrak"
+   }
+  },
+  {
+   "terms": {
+    "pl": "rezerwacja",
+    "en-GB": "booking",
+    "en-US": "reservation",
+    "de": "die Reservierung",
+    "fr": "la réservation",
+    "it": "la prenotazione",
+    "es": "la reserva",
+    "pt": "a reserva",
+    "nl": "de reservering",
+    "sv": "bokning",
+    "no": "reservasjon",
+    "da": "reservation",
+    "fi": "pöytävaraus",
+    "hu": "asztalfoglalás",
+    "ro": "rezervare",
+    "bg": "резервация",
+    "el": "η κράτηση",
+    "uk": "бронювання",
+    "ru": "бронирование"
+   },
+   "transliterations": {
+    "bg": "rezervatsiya",
+    "el": "i krátisi",
+    "uk": "broniuvannia",
+    "ru": "bronirovanie"
+   }
+  }
+ ]
+}

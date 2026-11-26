@@ -1,0 +1,82 @@
+:root {
+  --font-display: var(--font-display-face), Georgia, serif;
+  --font-body: var(--font-body-face), system-ui, sans-serif;
+
+  /* Violet from the 2023 prototype (#750d9e) on a cool lavender paper.
+     Text colours meet WCAG AA (4.5:1) on --bg and --surface. */
+  --bg: #f5f2fa;
+  --surface: #ffffff;
+  --surface-sunken: #ece6f5;
+  --ink: #1d1530;
+  --ink-soft: #3f3557;
+  --ink-muted: #5c5373;
+  --ink-faint: #6e6685;
+  --line: #e2dbee;
+  --line-strong: #cbbfdf;
+  --accent: #750d9e;
+  --accent-strong: #5a0a7a;
+  --accent-soft: #f2e6fa;
+  --accent-ring: rgb(117 13 158 / 0.22);
+  --accent-gradient: linear-gradient(135deg, #3a2fd6 0%, #750d9e 100%);
+  --on-accent: #ffffff;
+  --note: #ece9fd;
+  --teal: #0b6e63;
+  --teal-soft: #dcf2ee;
+  --rose: #a3195b;
+  --rose-soft: #fbe4ef;
+  --success: #0b6e63;
+  --danger: #b42318;
+  --danger-soft: #fde8e6;
+
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 28px;
+  --shadow-sm: 0 1px 2px rgb(29 21 48 / 0.06), 0 2px 6px rgb(29 21 48 / 0.04);
+  --shadow-md: 0 6px 20px -6px rgb(58 20 100 / 0.2);
+  --shadow-lg: 0 18px 40px -12px rgb(58 20 100 / 0.3);
+  --page-width: 1180px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+button:focus-visible {
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--accent-soft);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

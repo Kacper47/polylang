@@ -1,0 +1,104 @@
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 18px;
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background 0.15s,
+    color 0.15s,
+    border-color 0.15s;
+}
+
+.secondary {
+  border: 1.5px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.secondary:hover {
+  border-color: var(--accent);
+  color: var(--accent-strong);
+}
+
+.secondary svg {
+  width: 18px;
+  height: 18px;
+}
+
+.status {
+  color: var(--success);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.addMoreWrap {
+  display: grid;
+  gap: 12px;
+}
+
+.addMore {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 18px;
+  border: 1.5px dashed var(--line-strong);
+  border-radius: var(--radius-lg);
+}
+
+.addButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 20px;
+  border: none;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background 0.15s,
+    transform 0.15s;
+}
+
+.addButton:hover:not(:disabled) {
+  background: var(--accent-strong);
+  transform: translateY(-1px);
+}
+
+.addButton:disabled {
+  cursor: progress;
+  opacity: 0.6;
+}
+
+.addButton svg {
+  width: 18px;
+  height: 18px;
+}
+
+.full {
+  margin: 0;
+  color: var(--ink-soft);
+}
+
+.progress {
+  color: var(--ink-muted);
+  font-size: 0.875rem;
+  font-weight: 600;
+}

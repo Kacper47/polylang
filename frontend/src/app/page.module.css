@@ -1,0 +1,239 @@
+.page {
+  width: min(100% - 32px, var(--page-width));
+  margin: 0 auto;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+  padding: 24px 0 28px;
+  text-align: center;
+  justify-items: center;
+}
+
+.eyebrow {
+  margin: 0;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.title {
+  max-width: 18ch;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 6vw, 3.6rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+
+.title em {
+  color: var(--accent);
+  font-style: italic;
+}
+
+.lead {
+  max-width: 52ch;
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 1.0625rem;
+}
+
+.ribbon {
+  justify-self: stretch;
+  min-width: 0;
+  margin-top: 6px;
+}
+
+/* Mobile first: one column. From 900px: form panel on the left, content on the right. */
+.workspace {
+  display: grid;
+  gap: 24px;
+  grid-template-areas:
+    "panel"
+    "content";
+}
+
+.workspace[data-variant="set"] {
+  grid-template-areas:
+    "content"
+    "panel";
+}
+
+.panel {
+  grid-area: panel;
+  align-self: start;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-xl);
+  background: var(--surface);
+  box-shadow: var(--shadow-md);
+}
+
+.content {
+  grid-area: content;
+  display: grid;
+  align-content: start;
+  gap: 28px;
+  min-width: 0;
+}
+
+@media (min-width: 900px) {
+  .workspace,
+  .workspace[data-variant="set"] {
+    grid-template-columns: 400px minmax(0, 1fr);
+    grid-template-areas: "panel content";
+    gap: 36px;
+  }
+
+  .panel {
+    padding: 24px;
+  }
+}
+
+.steps {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+
+.stepsHeading {
+  margin: 0 0 4px;
+  font-family: var(--font-display);
+  font-size: 1.0625rem;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 18px;
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  counter-increment: step;
+}
+
+.step::before {
+  content: counter(step);
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  font-family: var(--font-display);
+  font-weight: 800;
+}
+
+.step:nth-child(2)::before {
+  background: var(--teal-soft);
+  color: var(--teal);
+}
+
+.step:nth-child(3)::before {
+  background: var(--rose-soft);
+  color: var(--rose);
+}
+
+/* Set page */
+.setHeader {
+  display: grid;
+  gap: 12px;
+}
+
+.pair {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink-soft);
+  font-weight: 700;
+}
+
+.setTitle {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 5vw, 2.6rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.badge {
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--surface-sunken);
+  color: var(--ink-soft);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.demoNote {
+  margin: 0;
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  background: var(--note);
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+}
+
+/* Not found / error */
+.message {
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+  padding: 64px 0;
+  text-align: center;
+}
+
+.messageTitle {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 2rem;
+}
+
+.messageText {
+  margin: 0;
+  color: var(--ink-soft);
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  height: 46px;
+  padding: 0 22px;
+  border: none;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--surface);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: var(--accent-strong);
+}

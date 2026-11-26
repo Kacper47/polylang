@@ -1,0 +1,658 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "PolyLang API",
+    "version": "2.0.0"
+  },
+  "paths": {
+    "/api/languages": {
+      "get": {
+        "tags": [
+          "meta"
+        ],
+        "summary": "List Languages",
+        "operationId": "list_languages_api_languages_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/LanguageOut"
+                  },
+                  "type": "array",
+                  "title": "Response List Languages Api Languages Get"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/meta": {
+      "get": {
+        "tags": [
+          "meta"
+        ],
+        "summary": "Meta",
+        "operationId": "meta_api_meta_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MetaOut"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/health": {
+      "get": {
+        "tags": [
+          "meta"
+        ],
+        "summary": "Health",
+        "operationId": "health_api_health_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": {
+                    "type": "string"
+                  },
+                  "type": "object",
+                  "title": "Response Health Api Health Get"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/sets": {
+      "post": {
+        "tags": [
+          "sets"
+        ],
+        "summary": "Create Set",
+        "operationId": "create_set_api_sets_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GenerateRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SetOut"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            }
+          },
+          "502": {
+            "description": "Bad Gateway",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            }
+          },
+          "504": {
+            "description": "Gateway Timeout",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/sets/{set_id}/words": {
+      "post": {
+        "tags": [
+          "sets"
+        ],
+        "summary": "Add Words",
+        "description": "Generate more words for the same languages, context and type, up to SET_MAX_WORDS.",
+        "operationId": "add_words_api_sets__set_id__words_post",
+        "parameters": [
+          {
+            "name": "set_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Set Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AppendRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SetOut"
+                }
+              }
+            }
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            },
+            "description": "Not Found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            },
+            "description": "Conflict"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            },
+            "description": "Unprocessable Content"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            },
+            "description": "Too Many Requests"
+          },
+          "502": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            },
+            "description": "Bad Gateway"
+          },
+          "504": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            },
+            "description": "Gateway Timeout"
+          }
+        }
+      }
+    },
+    "/api/sets/{set_id}": {
+      "get": {
+        "tags": [
+          "sets"
+        ],
+        "summary": "Read Set",
+        "operationId": "read_set_api_sets__set_id__get",
+        "parameters": [
+          {
+            "name": "set_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Set Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SetOut"
+                }
+              }
+            }
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            },
+            "description": "Not Found"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AppendRequest": {
+        "properties": {
+          "count": {
+            "type": "integer",
+            "maximum": 20.0,
+            "minimum": 1.0,
+            "title": "Count",
+            "default": 10
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "AppendRequest",
+        "description": "Add more words to an existing set (same languages, context and type)."
+      },
+      "ErrorCode": {
+        "type": "string",
+        "enum": [
+          "VALIDATION_ERROR",
+          "NOT_FOUND",
+          "RATE_LIMITED",
+          "DAILY_LIMIT_REACHED",
+          "LLM_TIMEOUT",
+          "LLM_UNAVAILABLE",
+          "LLM_INVALID_OUTPUT",
+          "SET_FULL",
+          "INTERNAL_ERROR"
+        ],
+        "title": "ErrorCode"
+      },
+      "ErrorDetail": {
+        "properties": {
+          "code": {
+            "$ref": "#/components/schemas/ErrorCode"
+          },
+          "fields": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Fields",
+            "default": []
+          }
+        },
+        "type": "object",
+        "required": [
+          "code"
+        ],
+        "title": "ErrorDetail"
+      },
+      "ErrorOut": {
+        "properties": {
+          "error": {
+            "$ref": "#/components/schemas/ErrorDetail"
+          }
+        },
+        "type": "object",
+        "required": [
+          "error"
+        ],
+        "title": "ErrorOut"
+      },
+      "GenerateRequest": {
+        "properties": {
+          "learn_language": {
+            "$ref": "#/components/schemas/LanguageCode"
+          },
+          "translation_language": {
+            "$ref": "#/components/schemas/LanguageCode"
+          },
+          "context": {
+            "type": "string",
+            "maxLength": 100,
+            "minLength": 2,
+            "title": "Context"
+          },
+          "kind": {
+            "$ref": "#/components/schemas/Kind",
+            "default": "words"
+          },
+          "count": {
+            "type": "integer",
+            "maximum": 20.0,
+            "minimum": 2.0,
+            "title": "Count",
+            "default": 10
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "learn_language",
+          "translation_language",
+          "context"
+        ],
+        "title": "GenerateRequest"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "Kind": {
+        "type": "string",
+        "enum": [
+          "words",
+          "phrases"
+        ],
+        "title": "Kind"
+      },
+      "LanguageCode": {
+        "type": "string",
+        "enum": [
+          "pl",
+          "en-GB",
+          "en-US",
+          "de",
+          "fr",
+          "it",
+          "es",
+          "pt",
+          "nl",
+          "sv",
+          "no",
+          "da",
+          "fi",
+          "hu",
+          "ro",
+          "bg",
+          "el",
+          "uk",
+          "ru"
+        ],
+        "title": "LanguageCode"
+      },
+      "LanguageOut": {
+        "properties": {
+          "code": {
+            "$ref": "#/components/schemas/LanguageCode"
+          },
+          "flag": {
+            "type": "string",
+            "title": "Flag"
+          },
+          "tts": {
+            "type": "string",
+            "title": "Tts"
+          },
+          "script": {
+            "type": "string",
+            "enum": [
+              "latin",
+              "cyrillic",
+              "greek"
+            ],
+            "title": "Script"
+          },
+          "enabled": {
+            "type": "boolean",
+            "title": "Enabled"
+          }
+        },
+        "type": "object",
+        "required": [
+          "code",
+          "flag",
+          "tts",
+          "script",
+          "enabled"
+        ],
+        "title": "LanguageOut"
+      },
+      "MetaOut": {
+        "properties": {
+          "provider": {
+            "type": "string",
+            "title": "Provider"
+          },
+          "demo_mode": {
+            "type": "boolean",
+            "title": "Demo Mode"
+          },
+          "context_max_length": {
+            "type": "integer",
+            "title": "Context Max Length",
+            "default": 100
+          },
+          "count_min": {
+            "type": "integer",
+            "title": "Count Min",
+            "default": 2
+          },
+          "count_max": {
+            "type": "integer",
+            "title": "Count Max",
+            "default": 20
+          },
+          "count_default": {
+            "type": "integer",
+            "title": "Count Default",
+            "default": 10
+          },
+          "set_max_words": {
+            "type": "integer",
+            "title": "Set Max Words",
+            "default": 40
+          }
+        },
+        "type": "object",
+        "required": [
+          "provider",
+          "demo_mode"
+        ],
+        "title": "MetaOut"
+      },
+      "SetOut": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "learn_language": {
+            "$ref": "#/components/schemas/LanguageCode"
+          },
+          "translation_language": {
+            "$ref": "#/components/schemas/LanguageCode"
+          },
+          "context": {
+            "type": "string",
+            "title": "Context"
+          },
+          "kind": {
+            "$ref": "#/components/schemas/Kind"
+          },
+          "demo": {
+            "type": "boolean",
+            "title": "Demo"
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Created At"
+          },
+          "words": {
+            "items": {
+              "$ref": "#/components/schemas/WordOut"
+            },
+            "type": "array",
+            "title": "Words"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "learn_language",
+          "translation_language",
+          "context",
+          "kind",
+          "demo",
+          "created_at",
+          "words"
+        ],
+        "title": "SetOut"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      },
+      "WordOut": {
+        "properties": {
+          "position": {
+            "type": "integer",
+            "title": "Position"
+          },
+          "term": {
+            "type": "string",
+            "title": "Term"
+          },
+          "translation": {
+            "type": "string",
+            "title": "Translation"
+          },
+          "transliteration": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Transliteration"
+          }
+        },
+        "type": "object",
+        "required": [
+          "position",
+          "term",
+          "translation",
+          "transliteration"
+        ],
+        "title": "WordOut"
+      }
+    }
+  }
+}

@@ -1,0 +1,128 @@
+.list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card {
+  position: relative;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  gap: 14px;
+  padding: 18px 18px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+  animation: rise 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  animation-delay: calc(var(--i) * 45ms);
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+
+.card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.number {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--ink-faint);
+}
+
+.main {
+  min-width: 0;
+  padding-right: 22px;
+}
+
+.termRow,
+.translationRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.term {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  overflow-wrap: anywhere;
+}
+
+.translit {
+  margin: 4px 0 0;
+  color: var(--ink-muted);
+  font-size: 0.9375rem;
+  font-style: italic;
+}
+
+.translationRow {
+  padding-top: 12px;
+  border-top: 1.5px dashed var(--line);
+}
+
+.translation {
+  flex: 1;
+  margin: 0;
+  color: var(--ink-soft);
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.speak {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 50%;
+  background: var(--surface-sunken);
+  color: var(--ink-soft);
+  cursor: pointer;
+  transition:
+    background 0.15s,
+    color 0.15s,
+    transform 0.15s;
+}
+
+.speakTerm {
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+}
+
+.speak:hover:not(:disabled) {
+  background: var(--accent);
+  color: var(--on-accent);
+  transform: scale(1.06);
+}
+
+.speak:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+.speak svg {
+  width: 18px;
+  height: 18px;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}

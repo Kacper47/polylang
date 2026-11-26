@@ -1,0 +1,18 @@
+.flag {
+  flex: none;
+  object-fit: cover;
+  border-radius: 4px;
+  box-shadow: 0 0 0 1px rgb(0 0 0 / 0.08);
+  background: var(--surface-sunken);
+}
+
+.md {
+  width: 24px;
+  height: 18px;
+}
+
+.lg {
+  width: 40px;
+  height: 30px;
+  border-radius: 6px;
+}

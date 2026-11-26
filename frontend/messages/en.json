@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "title": "PolyLang – AI-assisted vocabulary builder",
+    "description": "Pick two languages and a situation, and PolyLang prepares words with translations and pronunciation.",
+    "setTitle": "{context} – vocabulary set | PolyLang",
+    "notFoundTitle": "Set not found | PolyLang"
+  },
+  "header": {
+    "home": "PolyLang – home",
+    "interfaceLanguage": "Interface language"
+  },
+  "hero": {
+    "eyebrow": "Vocabulary for every situation",
+    "title": "What would you like to learn today?",
+    "lead": "Choose a language pair, describe a situation, and AI prepares words with translations and audio."
+  },
+  "form": {
+    "heading": "New set",
+    "learnLanguage": "I'm learning",
+    "translationLanguage": "Translate into",
+    "swap": "Swap languages",
+    "search": "Search languages…",
+    "noResults": "No matching language",
+    "context": "Situation or topic",
+    "contextPlaceholder": "e.g. dinner at a restaurant",
+    "contextHint": "{count}/{max} characters",
+    "examples": "Ideas",
+    "kind": "Type",
+    "kindWords": "Words",
+    "kindPhrases": "Phrases",
+    "count": "Number of items",
+    "submit": "Generate words",
+    "submitting": "Generating…",
+    "addMore": "Add {count} more",
+    "addMoreHint": "Same settings as the set on the page – new items are added to it. Change something to start a new set."
+  },
+  "examples": {
+    "restaurant": "dinner at a restaurant",
+    "airport": "at the airport",
+    "doctor": "at the doctor's",
+    "job": "job interview",
+    "shopping": "grocery shopping",
+    "hotel": "checking in at a hotel",
+    "smallTalk": "small talk with a neighbour",
+    "football": "football match"
+  },
+  "languages": {
+    "pl": "Polish",
+    "en-GB": "English (British)",
+    "en-US": "English (American)",
+    "de": "German",
+    "fr": "French",
+    "it": "Italian",
+    "es": "Spanish",
+    "pt": "Portuguese",
+    "nl": "Dutch",
+    "sv": "Swedish",
+    "no": "Norwegian",
+    "da": "Danish",
+    "fi": "Finnish",
+    "hu": "Hungarian",
+    "ro": "Romanian",
+    "bg": "Bulgarian",
+    "el": "Greek",
+    "uk": "Ukrainian",
+    "ru": "Russian"
+  },
+  "steps": {
+    "heading": "How it works",
+    "pick": "Pick the language you are learning and the language of translations.",
+    "describe": "Describe a situation – grocery shopping or a visit to the doctor, for example.",
+    "learn": "Study the cards, listen to the pronunciation and share the link with friends."
+  },
+  "result": {
+    "pair": "{learn} → {translation}",
+    "copyLink": "Copy link",
+    "copied": "Link copied",
+    "copyFailed": "Could not copy. Copy the address from the browser bar.",
+    "listenTerm": "Listen: {text}",
+    "listenTranslation": "Listen to the translation: {text}",
+    "noVoice": "This browser has no voice for {language}",
+    "noSpeech": "This browser does not support speech",
+    "transliteration": "Latin script",
+    "wordCount": "{count, plural, one {# word} other {# words}}",
+    "phraseCount": "{count, plural, one {# phrase} other {# phrases}}",
+    "addWords": "Add {count, plural, one {# more word} other {# more words}}",
+    "addPhrases": "Add {count, plural, one {# more phrase} other {# more phrases}}",
+    "progress": "{current} of {max}",
+    "full": "This set already has {max} items. Generate a new one to get more."
+  },
+  "recent": {
+    "heading": "Recent sets",
+    "empty": "Your sets will show up here.",
+    "clear": "Clear list"
+  },
+  "demo": {
+    "label": "Demo mode",
+    "notice": "No AI model is connected, so you will see sample restaurant vocabulary whatever topic and type you enter.",
+    "setTitle": "Demo sample: restaurant",
+    "setNotice": "This set was made in demo mode, without an AI model, so it holds sample restaurant vocabulary instead of the topic you entered."
+  },
+  "errors": {
+    "VALIDATION_ERROR": "Please check the form and try again.",
+    "NOT_FOUND": "Not found.",
+    "RATE_LIMITED": "Too many requests. Try again in {minutes, plural, one {# minute} other {# minutes}}.",
+    "DAILY_LIMIT_REACHED": "Today's generation limit has been reached. Come back tomorrow!",
+    "LLM_TIMEOUT": "The model took too long to answer.",
+    "LLM_UNAVAILABLE": "The AI model is temporarily unavailable.",
+    "LLM_INVALID_OUTPUT": "The model returned an invalid answer.",
+    "INTERNAL_ERROR": "Something went wrong on our side.",
+    "NETWORK_ERROR": "Cannot reach the server.",
+    "retry": "Try again",
+    "contextTooShort": "Enter at least 2 characters.",
+    "pageTitle": "Something went wrong",
+    "pageText": "The page could not be loaded. Please try again in a moment.",
+    "SET_FULL": "This set already has the maximum number of items. Generate a new one."
+  },
+  "notFound": {
+    "title": "There is no such set",
+    "text": "The link may be incomplete or wrong.",
+    "back": "Create a new set"
+  },
+  "footer": {
+    "text": "PolyLang – a portfolio project. Translations are generated by AI and may contain mistakes."
+  },
+  "preview": {
+    "heading": "This is what a set looks like",
+    "example1": "a cup of coffee",
+    "example2": "the bill",
+    "example3": "enjoy your meal!"
+  },
+  "loading": {
+    "new": "Putting your words together…",
+    "append": "Adding more…"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "title": "PolyLang – słówka do nauki z pomocą AI",
+    "description": "Wybierz języki i sytuację, a PolyLang przygotuje słówka z tłumaczeniem i wymową.",
+    "setTitle": "{context} – zestaw słówek | PolyLang",
+    "notFoundTitle": "Nie znaleziono zestawu | PolyLang"
+  },
+  "header": {
+    "home": "PolyLang – strona główna",
+    "interfaceLanguage": "Język interfejsu"
+  },
+  "hero": {
+    "eyebrow": "Słownictwo na każdą sytuację",
+    "title": "Czego chcesz się dziś nauczyć?",
+    "lead": "Wybierz parę języków, opisz sytuację, a AI przygotuje słówka z tłumaczeniem i odsłuchem."
+  },
+  "form": {
+    "heading": "Nowy zestaw",
+    "learnLanguage": "Uczę się",
+    "translationLanguage": "Tłumaczenie na",
+    "swap": "Zamień języki",
+    "search": "Szukaj języka…",
+    "noResults": "Brak takiego języka",
+    "context": "Sytuacja lub temat",
+    "contextPlaceholder": "np. wizyta w restauracji",
+    "contextHint": "{count}/{max} znaków",
+    "examples": "Pomysły",
+    "kind": "Rodzaj",
+    "kindWords": "Słówka",
+    "kindPhrases": "Zwroty",
+    "count": "Liczba pozycji",
+    "submit": "Generuj słówka",
+    "submitting": "Generuję…",
+    "addMore": "Dodaj kolejne {count}",
+    "addMoreHint": "Te same ustawienia co zestaw obok – nowe pozycje dopiszą się do niego. Zmień coś, żeby utworzyć nowy zestaw."
+  },
+  "examples": {
+    "restaurant": "wizyta w restauracji",
+    "airport": "na lotnisku",
+    "doctor": "u lekarza",
+    "job": "rozmowa o pracę",
+    "shopping": "zakupy w sklepie spożywczym",
+    "hotel": "zameldowanie w hotelu",
+    "smallTalk": "small talk z sąsiadem",
+    "football": "mecz piłki nożnej"
+  },
+  "languages": {
+    "pl": "polski",
+    "en-GB": "angielski (brytyjski)",
+    "en-US": "angielski (amerykański)",
+    "de": "niemiecki",
+    "fr": "francuski",
+    "it": "włoski",
+    "es": "hiszpański",
+    "pt": "portugalski",
+    "nl": "niderlandzki",
+    "sv": "szwedzki",
+    "no": "norweski",
+    "da": "duński",
+    "fi": "fiński",
+    "hu": "węgierski",
+    "ro": "rumuński",
+    "bg": "bułgarski",
+    "el": "grecki",
+    "uk": "ukraiński",
+    "ru": "rosyjski"
+  },
+  "steps": {
+    "heading": "Jak to działa",
+    "pick": "Wybierz język, którego się uczysz, i język tłumaczenia.",
+    "describe": "Opisz sytuację – na przykład zakupy albo wizytę u lekarza.",
+    "learn": "Ucz się z kart, odsłuchuj wymowę i wyślij link znajomym."
+  },
+  "result": {
+    "pair": "{learn} → {translation}",
+    "copyLink": "Kopiuj link",
+    "copied": "Skopiowano link",
+    "copyFailed": "Nie udało się skopiować. Skopiuj adres z paska przeglądarki.",
+    "listenTerm": "Odsłuchaj: {text}",
+    "listenTranslation": "Odsłuchaj tłumaczenie: {text}",
+    "noVoice": "Brak głosu dla języka: {language} w tej przeglądarce",
+    "noSpeech": "Ta przeglądarka nie obsługuje odczytu na głos",
+    "transliteration": "Zapis łaciński",
+    "wordCount": "{count, plural, one {# słówko} few {# słówka} many {# słówek} other {# słówka}}",
+    "phraseCount": "{count, plural, one {# zwrot} few {# zwroty} many {# zwrotów} other {# zwrotu}}",
+    "addWords": "Dodaj kolejne {count, plural, one {# słówko} few {# słówka} many {# słówek} other {# słówka}}",
+    "addPhrases": "Dodaj kolejne {count, plural, one {# zwrot} few {# zwroty} many {# zwrotów} other {# zwrotu}}",
+    "progress": "{current} z {max}",
+    "full": "Zestaw ma już {max} pozycji. Żeby dostać więcej, wygeneruj nowy."
+  },
+  "recent": {
+    "heading": "Ostatnie zestawy",
+    "empty": "Tu pojawią się Twoje zestawy.",
+    "clear": "Wyczyść listę"
+  },
+  "demo": {
+    "label": "Tryb demo",
+    "notice": "Model AI nie jest podłączony, więc pokazujemy przykładowe słówka z restauracji – niezależnie od wpisanego tematu i rodzaju.",
+    "setTitle": "Przykład demo: restauracja",
+    "setNotice": "Ten zestaw powstał w trybie demo, bez modelu AI, więc zawiera przykładowe słówka z restauracji zamiast wpisanego tematu."
+  },
+  "errors": {
+    "VALIDATION_ERROR": "Sprawdź pola formularza i spróbuj ponownie.",
+    "NOT_FOUND": "Nie znaleziono.",
+    "RATE_LIMITED": "Za dużo zapytań. Spróbuj ponownie za {minutes, plural, one {# minutę} few {# minuty} many {# minut} other {# minuty}}.",
+    "DAILY_LIMIT_REACHED": "Wyczerpaliśmy dzisiejszy limit generowania. Zapraszamy jutro!",
+    "LLM_TIMEOUT": "Model odpowiadał zbyt długo.",
+    "LLM_UNAVAILABLE": "Model AI jest chwilowo niedostępny.",
+    "LLM_INVALID_OUTPUT": "Model zwrócił niepoprawną odpowiedź.",
+    "INTERNAL_ERROR": "Coś poszło nie tak po naszej stronie.",
+    "NETWORK_ERROR": "Brak połączenia z serwerem.",
+    "retry": "Spróbuj ponownie",
+    "contextTooShort": "Wpisz co najmniej 2 znaki.",
+    "pageTitle": "Coś poszło nie tak",
+    "pageText": "Nie udało się wczytać strony. Spróbuj ponownie za chwilę.",
+    "SET_FULL": "Ten zestaw ma już maksymalną liczbę pozycji. Wygeneruj nowy."
+  },
+  "notFound": {
+    "title": "Nie ma takiego zestawu",
+    "text": "Link może być niepełny albo błędny.",
+    "back": "Utwórz nowy zestaw"
+  },
+  "footer": {
+    "text": "PolyLang – projekt portfolio. Tłumaczenia generuje AI i mogą zawierać błędy."
+  },
+  "preview": {
+    "heading": "Tak wygląda zestaw",
+    "example1": "filiżanka kawy",
+    "example2": "rachunek",
+    "example3": "smacznego!"
+  },
+  "loading": {
+    "new": "Układam słówka…",
+    "append": "Dopisuję kolejne…"
+  }
+}
